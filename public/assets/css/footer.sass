@@ -1,0 +1,61 @@
+@import 'global.sass'
+
+footer
+    background: $blue
+    h4,p,li,a
+        color: #fff
+    .foot-menus
+        margin: 0px
+        padding: 0px
+        list-style: none
+        a
+            text-decoration: none
+            color: $white
+            &:hover
+                color: $yellow
+    h4
+        font-family: $grbold
+        font-weight: 600
+        font-size: 22px
+        margin-bottom: 15px
+    .foot-3
+        padding-left: 60px
+    .foot-1
+        padding-right: 70px
+    hr
+        border-color: $white
+    .social-cards
+        margin-top: 20px
+        ul
+            margin: 0px
+            padding: 0px
+            li
+                display: inline-block
+                a
+                    text-decoration: none
+                    font-size: 22px
+                    border: 1px solid $green
+                    background: $green
+                    color: $blue
+                    border-radius: 100px
+                    width: 40px
+                    height: 40px
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    &:hover
+                        background: $yellow
+                        color: $black
+                        border-color: $yellow
+
+            li:not(:last-child)
+                margin-right: 10px
+
+@media only screen and (max-width:999px)
+    footer
+        .foot-3
+            padding-left: 10px
+        .foot-1
+            padding-right: 10px
+        .foot-2,.foot-3,.foot-4
+            margin-top: 45px

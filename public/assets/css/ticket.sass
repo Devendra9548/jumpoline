@@ -1,0 +1,355 @@
+@import 'global.sass'
+
+#CtSpinner,#messagehere
+    text-align: center
+    margin-left: auto
+    margin-right: auto
+    display: none
+
+.other-activities
+    display: none
+    width: 100%
+#Trampoline
+    display: table
+
+.tr-pink
+    background: $pink
+
+#tfour,#tfive,#tzero
+    display: none
+.content-section
+    background: $blue
+    table
+        background: #fff
+        border-radius: 10px
+        border: 1px solid $black
+        overflow: hidden
+        width: 100%
+        tr,th,td
+            border: 1px solid $black
+            color: $blue
+            padding: 15px 20px
+            font-size: 18px
+            font-family: $grmedium
+            font-weight: 500
+        th
+            font-family: $grbold
+            background: $green
+            text-align: center
+            font-size: 20px
+    .tleft
+        tr,th,td
+            font-size: 20px
+            font-weight: bold
+            font-family: $grbold
+        th
+            background: $green
+            text-align: left
+        tr:hover
+            cursor: pointer
+            background: $pink
+            td
+                color: $black
+
+    .right-clms
+        display: flex
+        flex-direction: column
+        align-items: center
+        justify-content: space-between
+    .shoes-table
+        th
+            background: #fff
+        p
+            color: $blue
+            font-size: 20px
+            margin-top: 10px
+        h2
+            color: #272D96
+            font-weight: bold
+            font-size: 36px
+            padding: 0px 50px
+            line-height: 53px
+        .right
+            width: 60%
+        .left
+            img
+                width: 160px
+
+.ticket-section
+    .mainheading
+        display: flex
+        align-items: center
+        justify-content: center
+        flex-direction: column
+    .hrline
+        color: #fff
+        width: 160px
+        border-top: 6px solid #fff
+        opacity: 1
+    h2
+        color: #fff
+    h3
+        font-style: italic
+        text-transform: uppercase
+    .row
+        border: 1px solid $blue
+        border-radius: 30px
+        background: $blue
+        padding: 30px
+        label
+            color: $white
+            font-size: 14px
+            font-weight: bold
+            margin-bottom: 2px
+        input,select
+            background-color: $blue
+            color: $white
+        ::placeholder
+            color: #afafaf
+    .sameall
+        background: rgb(255 249 255 / 73%)
+        padding: 20px
+        border-radius: 20px
+        margin: 10px
+        border: 2px solid $white
+    .first
+        .option
+            display: flex
+            align-items: center
+            width: 100%
+            height: 50px
+            border-radius: 10px
+            overflow: hidden
+            font-size: 18px
+            font-weight: bold
+            color: white
+            cursor: pointer
+            margin-bottom: 15px
+        input,label
+            cursor: pointer
+
+        .option input
+            display: none
+
+        .option label
+            display: flex
+            flex: 1
+            justify-content: space-between
+            align-items: center
+            color: #fff
+            font-weight: normal
+            position: relative
+            border: 5px solid $blue
+            font-size: 13px
+
+        .option .icon
+            width: 50px
+            text-align: center
+            position: absolute
+            right: -5px
+            height: 55px
+            display: flex
+            justify-content: center
+            align-items: center
+        .icon-down
+            display: none
+
+        .option:nth-child(1) label,
+        .option:nth-child(2) label,
+        .option:nth-child(3) label,
+        .option:nth-child(4) label,
+        .option:nth-child(5) label,
+        .option:nth-child(6) label
+            background-color: $blue
+            padding: 12px 5px
+
+        .option input:checked + label
+            background-color: #fff
+            border: 2px solid #fff
+            color: #000
+            font-weight: bold
+
+        .icon-down
+            display: none
+        .icon-left
+            display: flex
+
+        .icon
+            background-color: $blue
+            color: $yellow
+
+        .option:nth-child(2) .icon,
+        .option:nth-child(3) .icon
+            background-color: $blue
+    .left
+        outline: 2px solid #f3eeee
+        border: 2px solid #ffffff
+        outline-offset: 5px
+        margin: 15px
+        label
+            color: $blue
+            font-size: 14px
+            font-weight: bold
+            margin-bottom: 2px
+
+    .center
+        background: rgb(38 42 106 / 87%)
+        #price
+            display: block
+            color: $white
+            font-size: 11px
+            line-height: 12px
+            font-weight: bold
+        .submessage
+            font-size: 11px
+            font-weight: normal
+            line-height: 16px
+        .li-maker
+            background-color: $blue
+            color: $white
+            border: var(--bs-border-width) solid var(--bs-border-color)
+            padding: 12px 12px !important
+            margin: 10px 0px
+            border-radius: 6px
+            justify-content: space-between
+
+    .inner-row
+        border-radius: 10px
+        padding: 15px 5px
+        border: 1px solid #fff
+        margin: 0px
+    ul
+        padding: 0px 0px !important
+        margin-bottom: 10px!important
+        list-style: none!important
+        color: #fff
+        .btn
+            width: 40px
+            height: 40px
+            font-size: 20px
+            font-weight: bold
+            border: 2px solid black
+            border-radius: 6px
+            background-color: white
+            cursor: pointer
+            display: flex
+            align-items: center
+            justify-content: center
+            &:hover
+                color: #000!important
+        li
+            color: #fff
+        .dot
+            color: #fff
+            font-weight: bold
+            font-size: 14px
+            margin-top: -6px !important
+            display: block
+    .white-layer
+        background: #fff
+        border-radius: 25px
+
+    .number-input
+        display: flex
+        align-items: center
+        gap: 5px
+        margin-left: 25px
+
+    .input-box
+        width: 90px
+        height: 40px
+        text-align: center
+        font-size: 18px
+        font-weight: bold
+        border: 2px solid white
+        border-radius: 6px
+        background-color: #1f3b1f00
+        color: white
+        outline: none
+    .third
+        h3
+            font-style: italic
+        .h3-first
+            font-style: normal
+        .promo-label
+            position: relative
+            button
+                position: absolute
+                right: 0px
+                top: 0px
+                position: absolute
+                right: 0px
+                top: 0px
+                padding: 12px
+                border: 1px solid #0000004d
+                color: $blue
+                border-top-right-radius: 10px
+                border-bottom-right-radius: 10px
+            input
+                width: 100%
+                padding: 12px
+                border-radius: 10px
+                border: 1px solid #0000004d
+        li
+            color: $blue
+            font-weight: 600
+            border-bottom: 1px solid #cecdcd
+            padding-bottom: 10px
+            padding-top: 10px
+            position: relative
+            text-transform: uppercase
+            font-size: 14px
+            .tdot
+                position: absolute
+                left: -12px
+                font-size: 30px
+                top: 1px
+                color: $blue
+        p
+            color: $blue
+        p.total-price
+            margin-bottom: 5px!important
+            margin-top: 40px!important
+        .btn-orange-2
+            display: block!important
+            width: 100%!important
+            padding: 12px!important
+            text-align: center !important
+            background: $yellow
+            color: $blue
+            font-weight: bold
+            border: 1px solid $yellow
+            border-radius: 10px
+            margin-bottom: 30px
+
+        .checkout
+            border: 1px solid #000
+            padding: 30px
+            border-radius: 10px
+            outline: 1px solid #000
+            outline-offset: 8px
+            background: #fff !important
+
+@media only screen and (max-width: 1280px)
+    .ticket-section .row
+        padding: 30px 30px
+        margin: 30px
+
+@media only screen and (max-width:1280px)
+    .ticket-section
+        .col-md-4
+            padding: 0px
+        .first .option label
+            font-size: 13px
+        .row
+            padding: 30px 15px
+        .container
+            max-width: 1200px
+
+@media only screen and (max-width:768px)
+    .ticket-section .row
+        padding: 30px 0px
+        margin: 0px
+    .ticket-section .sameall
+        margin: 0px!important
+        margin-top: 20px!important

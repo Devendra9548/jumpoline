@@ -1,0 +1,86 @@
+@import 'global.sass'
+
+.second-section
+    h1
+        color: $blue
+    p
+        color: $black
+        font-family: $grmedium
+        margin-top: 10px
+
+#movinggame,#vrmoving
+    animation: floatUpDown 4s ease-in-out infinite
+
+
+.main-activities
+    background: $blue
+    position: relative
+    h2
+        color: $white
+        font-size: 26px
+        margin-bottom: 15px
+    .row-ct
+        margin-bottom: 200px
+    .bg-green
+        background-image: url(/assets/imgs/activities/green-line.png)
+        background-size: 62% 86%
+        background-repeat: no-repeat
+        background-position: center center
+        padding-top: 30px
+    .img-activity
+        height: 310px
+        object-fit: cover
+        border-radius: 20px
+        box-shadow: 0px 0px 12px 0px #000000b0
+    .row-ct-last
+        margin-bottom: -60px
+        padding-bottom: 80px
+    .img-kiddie-ride
+        position: absolute
+        width: 79px
+        top: 127px
+        transform: rotate(4deg)
+        left: 23px
+        z-index: 9
+        display: none
+
+    .img-arcade-games
+        width: 200px
+    .img-drum
+        width: 200px
+        position: absolute
+        right: 0px
+        top: 25px
+    .img-ranbo
+        position: absolute
+        bottom: -18px
+        width: 100%
+        left: 0%
+        z-index: 1
+        opacity: 0.04
+    .rr-1
+        position: relative
+        z-index: 10
+
+@media only screen and (max-width:1280px)
+    .main-activities .img-kiddie-ride
+        position: absolute
+        width: 79px
+        top: 131px
+        transform: rotate(8deg)
+
+@media only screen and (max-width:768px)
+    .main-activities
+        .img-arcade-games
+            display: none
+        .row-ct
+            .main
+                text-align: center
+                margin-top: 30px
+
+@keyframes floatUpDown
+    0%, 100%
+        transform: translateY(0)
+
+    50%
+        transform: translateY(-60px)

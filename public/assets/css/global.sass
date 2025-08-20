@@ -1,0 +1,114 @@
+$blue: #272D96
+$green: #13D803
+$black: #1C1C1C
+$yellow: #FFF300
+$lightblue: #00F0FF
+$white: #F7F7F7
+$pink: #E6007E
+
+$grbook: "GRBook"
+$grbold: "GRBold"
+$grmedium: "GRBoldM"
+$grsmall: "GRSmall"
+$mplus: "M PLUS Rounded 1c", sans-serif
+
+body,html
+  overflow-x: hidden !important
+
+::-webkit-scrollbar
+  width: 10px
+
+::-webkit-scrollbar-track
+  background: $white
+
+::-webkit-scrollbar-thumb
+  background: $green
+
+::-webkit-scrollbar-thumb:hover
+  background: $yellow
+
+#CtSpinner,#messagehere
+  display: none
+
+@font-face
+  font-family: $grsmall
+  src: url("/assets/fonts/Gotham-Rounded-Light.otf")
+
+@font-face
+  font-family: $grmedium
+  src: url("/assets/fonts/Gotham-Rounded-Medium.otf")
+
+@font-face
+  font-family: $grbook
+  src: url("/assets/fonts/Gotham-Rounded-Book.otf")
+
+@font-face
+  font-family: $grbold
+  src: url("/assets/fonts/Gotham-Rounded-Bold.otf")
+
+@mixin btn-blue
+  background: $green
+  padding: 5px 14px
+  display: block
+  border: 1px dashed $blue
+  color: $blue
+
+.book-now
+  @include btn-blue
+  color: $blue !important
+
+h1
+  color: $green
+  font-family: $grbold
+  margin-bottom: 0px
+
+h2,h3,h4,h5,h6
+  color: $blue
+  font-family: $grbold
+  margin-bottom: 0px
+
+p,a,li,ul,body,span,button,ol
+  color: $black
+  font-family: $mplus
+
+h1
+  color: $yellow
+
+h2
+  color: $blue
+  font-weight: bold
+  font-size: 36px
+
+p
+  font-size: 16px
+  line-height: 30px
+  font-weight: 500
+  font-family: $grmedium
+  color: $white
+  margin-bottom: 0px
+
+li
+  font-size: 16px
+  line-height: 30px
+  font-weight: 500
+
+h3
+  font-size: 20px
+  line-height: 30px
+  font-weight: 700
+  color: $blue
+
+@media only screen and (max-width:1200px)
+  h2
+    font-size: 34px
+    line-height: 38px
+
+@media only screen and (max-width:768px)
+  h1
+    font-size: 24px
+    line-height: 40px
+    h2
+      font-size: 32px
+      line-height: 46px
+    .btn-yellow
+      font-size: 16px

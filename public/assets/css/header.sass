@@ -1,0 +1,61 @@
+@import 'global.sass'
+
+header
+    background: $blue
+    position: sticky
+    top: 0px
+    z-index: 100
+    .mainnav
+        ul
+            list-style: none
+            margin: 0px
+            padding: 0px
+            li
+                display: inline-block
+                a
+                    text-decoration: none
+                    color: $white
+                    font-weight: 600
+                    letter-spacing: 1.2px
+                    &:hover
+                        color: $yellow
+            li:not(:last-child)
+                margin-right: 35px
+
+.mb-menu
+    display: none
+
+@media only screen and (min-width:768px) and (max-width:999px)
+    .mainlogo
+        img
+            width: 190px
+
+@media only screen and (max-width:999px)
+    .mb-menu
+        display: block
+        a
+            i
+                color: $green
+                font-size: 30px
+    .menus,#mbclose
+        display: none
+    .mainheader-active
+        #mbclose
+            display: block
+        #openmenu
+            display: none   
+        .menus
+            display: block
+            position: absolute
+            left: 0px
+            background: $black
+            width: 100%
+            padding: 20px
+            top: 72px
+            li
+                display: block
+            .last-li
+                display: inline-block
+
+            li:not(:last-child)
+                margin-bottom: 15px
